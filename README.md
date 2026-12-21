@@ -40,3 +40,5 @@ Keep your filled-in copy out of any public repository, since it contains persona
 ## Usage
 
 > Write to recruiter@example.com about this job: [paste the ad or a link]
+
+Or just paste a job ad that includes a contact email. The draft is created right away, without asking you to confirm anything first.

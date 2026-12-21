@@ -1,6 +1,6 @@
 ---
 name: recruiter-outreach
-description: Use when the user wants to email a recruiter or apply to a job by email. Picks the matching CV from Google Drive and creates a Gmail draft with it attached. Never sends.
+description: Use when the user wants to email a recruiter or apply to a job by email, or pastes a job ad with a contact email. Picks the matching CV from Google Drive and creates a Gmail draft with it attached, without asking first. Never sends.
 ---
 
 # Recruiter outreach
@@ -8,6 +8,8 @@ description: Use when the user wants to email a recruiter or apply to a job by e
 Turn a recruiter's email address, plus an optional job ad, into a ready-to-review Gmail draft in the user's voice with the right CV attached.
 
 The result is always a **draft**. Do not send it from this skill: the user reviews and sends it.
+
+**Create the draft without asking first.** A pasted job ad with a contact address is itself the request, even with no other text. Do not ask the user to approve the address, the wording, the CV or the creation of the draft: they review all of them in the draft. Make the reasonable choice, create the draft, and mention any assumption in the report. The only reasons to stop and ask are that there is no recruiter address anywhere, or that a setting below is still a placeholder.
 
 ## Settings
 
@@ -25,7 +27,7 @@ Fill these in before first use. If a value is still a placeholder, ask the user 
 
 ## Input
 
-- **Recruiter email: required.** If it is missing, ask for it. If the ad contains an address, offer that one and wait for confirmation. If the ad shows a different address from the one the user gave, use the user's and mention the difference.
+- **Recruiter email: required.** If the user did not give one but the ad contains an address, use that one without asking for confirmation, and state it in the report. If the ad has several addresses, use the one it gives for sending CVs. Ask only if there is no address in the message or the ad. If the ad shows a different address from the one the user gave, use the user's and mention the difference.
 - **Job ad: optional.** Text, link or screenshot. If a link cannot be read, ask the user to paste the text rather than guessing what the job is.
 - **Field: optional.** The recruiter's area, when there is no specific ad.
 - **Context: optional.** The recruiter's name, or how they met (LinkedIn post, meetup, referral).
